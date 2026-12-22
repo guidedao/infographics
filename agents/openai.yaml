@@ -1,0 +1,4 @@
+interface:
+  display_name: "Infographics"
+  short_description: "Выбор, дизайн и проверка графиков и схем"
+  default_prompt: "Используй $infographics, чтобы выбрать форму и проверить, что читатель увидит главное сравнение."
